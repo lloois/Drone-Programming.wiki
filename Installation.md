@@ -15,6 +15,7 @@ next we want to add the following lines of code into the File:
             `psk="my_wifi_password_here"`
         `}`
 
+
 Then we can insert the sd card in the Raspberry Py and can set up an SSH connection to our raspberry. 
 The username will be `pi` and the password will be `raspberry`
 
@@ -42,3 +43,6 @@ then go to `interface options`
 * then edit the config.txt file `sudo nano /boot/config.txt`
 * add the following line after `[all]`: `dtoverlay=disable-bt`
 * reboot `sudo reboot`
+
+### Check for the connection with the Flightcontroller
+`mavproxy.py --master=/dev/ttyAMA0`
