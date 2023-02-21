@@ -30,3 +30,15 @@ Type in the following orders to install everything that is needed
 * `sudo pip install pyserial`
 * `sudo pip install dronekit`
 * `sudo pip install MAVProxy`
+
+### Activate UART
+To go to the raspi-config, type `sudo raspi-config`
+then go to `interface options`
+* Would you like a login shell to be accessible over serial? `No`
+* Would you like the serial port hardware to be enabled? `Yes`
+
+### Disable Bluetoothdevice that is using UART
+* check for it with `ls /dev/ttyAMA0`
+* then edit the config.txt file `sudo nano /boot/config.txt`
+* add the following line after `[all]`: `dtoverlay=disable-bt`
+* reboot `sudo reboot`
