@@ -17,3 +17,16 @@ next we want to add the following lines of code into the File:
 
 Then we can insert the sd card in the Raspberry Py and can set up an SSH connection to our raspberry. 
 The username will be `pi` and the password will be `raspberry`
+
+### Installations on the Raspberry Pi
+Type in the following orders to install everything that is needed
+
+* `sudo apt-get update`
+* `sudo apt-get upgrade`
+* `sudo apt-get install python-pip`
+* `sudo apt-get install python-dev`
+* `sudo pip install future`
+* `sudo apt-get install screen python-wxgtk4.0 python-lxml`
+* `sudo pip install pyserial`
+* `sudo pip install dronekit`
+* `sudo pip install MAVProxy`
