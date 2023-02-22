@@ -46,3 +46,5 @@ then go to `interface options`
 
 ### Check for the connection with the Flightcontroller
 `mavproxy.py --master=/dev/ttyAMA0`
+
+If it fails, check for the Baudrate. 57600 is a typical value, which can be changed in Missionplaner.
