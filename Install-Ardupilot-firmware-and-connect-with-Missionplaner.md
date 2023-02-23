@@ -10,5 +10,5 @@ If Windows has any problems detecting the Flightcontroler, using custom drivers 
 * Then select the correct firmware for your Flightcontroller [here](https://firmware.ardupilot.org/Tools/Bootloaders/)
 * Flash the immage to your flightcontroller with balenaEtcher or Betaflightconfigurator
 * reconnect via USB
-* Open Missionplaner, selsct the correct Baudrate and click connect
+* Open Missionplaner, select the correct Baudrate and click connect
 * The connection is set, when Missionplaner says connected
