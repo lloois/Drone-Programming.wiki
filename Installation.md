@@ -48,3 +48,5 @@ then go to `interface options`
 `mavproxy.py --master=/dev/ttyAMA0`
 
 If it fails, check for the Baudrate. 57600 is a typical value, which can be changed in Missionplaner.
+
+from here on, you can continue giving comands by [MAVProxy](https://ardupilot.org/mavproxy/)
