@@ -27,7 +27,9 @@ Type in the following orders to install everything that is needed
 * `sudo apt-get install python3-pip`
 * `sudo apt-get install python-dev`
 * `sudo pip install future`
-* `sudo apt-get install screen python-wxgtk4.0 python-lxml`
+* `sudo apt-get install screen`
+* `sudo apt-get install python3-lxml`
+* `sudo apt-get install python3-wxgtk4.0`
 * `sudo pip install pyserial`
 * `sudo pip install dronekit`
 * `sudo pip install MAVProxy`
