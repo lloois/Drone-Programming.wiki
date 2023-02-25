@@ -36,7 +36,7 @@ Type in the following orders to install everything that is needed
 
 ### Activate UART
 To go to the raspi-config, type `sudo raspi-config`
-then go to `interface options`
+then go to `interface options`, select I6 `Serial Port`
 * Would you like a login shell to be accessible over serial? `No`
 * Would you like the serial port hardware to be enabled? `Yes`
 
