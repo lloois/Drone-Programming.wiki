@@ -1,7 +1,7 @@
 Here I want to describe the installation of APSync in the Raspberry Pi Zero 2 and the setup in order to start Programming
 
 ### Setup the Raspberry Pi
-First we need an image on the Raspberry. We can install an complete image on an SD Card from [here](https://www.docs.rpanion.com/software/rpanion-server). Follow the instructions and flash it with the Software [baleneEtcher](https://www.balena.io/etcher#download-etcher). 
+An easy way ist to install an image on the Raspberry. An complete image for the SD Card is [here](https://www.docs.rpanion.com/software/rpanion-server). Follow the instructions and flash it with the Software [baleneEtcher](https://www.balena.io/etcher#download-etcher). 
 Next add a file named `wpa_supplicant.conf` to the boot folder on the SD card to get into whe WiFi. 
 Then add the following lines of code into the File:
 
