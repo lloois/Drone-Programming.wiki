@@ -1,9 +1,10 @@
 # Installation
-
-To install mavlink, there is usualy a need to incease the swapsice of the raspberry pi.
-To increase the swapsice on the sd card, follow this steps:
+The installation instruction is mostly simular to this guide form [RC Bellergy](https://bellergy.com/6-install-and-setup-mavlink-router/)
+Some minor fixes and adjustmends had to be done so it is needed to follow this guide to make it working.
 
 ### Change swap sice
+To install mavlink, there is usualy a need to incease the swapsice of the raspberry pi.
+To increase the swapsice on the sd card, follow this steps:
 
 * `sudo dphys-swapfile swapoff`
 
@@ -33,6 +34,7 @@ type the  following comands:
 * `sudo pip3 install meson`
 * `meson setup build .`
 * `ninja -C build`
+`* sudo ninja -C build install`
 
 * `sudo mkdir /etc/mavlink-router`
 * `cd /etc/mavlink-router`
@@ -40,16 +42,16 @@ type the  following comands:
 
 change config like this:
 
-`[General]`
-   `TcpServerPort=5760`
-   `ReportStats=false`
-   `MavlinkDialect=common`
+ * [General]
+*    TcpServerPort=5760
+*    ReportStats=false
+*    MavlinkDialect=common
 
-`[UartEndpoint serial0]`
-   `Device=/dev/ttyAMA0`
-   `Baud=38400`
+* [UartEndpoint serial0]
+*    Device=/dev/ttyAMA0
+*    Baud=38400
 
-`[UdpEndpoint local]`
-   `Mode=normal`
-   `Address=127.0.0.1`
-   `Port=14550`
+* [UdpEndpoint local]
+*    Mode=normal
+*    Address=127.0.0.1
+*    Port=14550
