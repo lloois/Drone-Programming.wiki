@@ -55,3 +55,42 @@ change config like this:
 *    Mode=normal
 *    Address=127.0.0.1
 *    Port=14550
+
+### Start mavlink router
+
+`mavlink-routerd -e 192.168.178.35` (change the ip adress to your groundstation)
+
+### Connect QGroundcontroll to mavlink-router
+
+![image](https://user-images.githubusercontent.com/74785007/223428624-7e437010-10c2-407a-8ac5-b20687fa90c8.png)
+
+### autostart with systemctl
+
+make file
+`sudo nano /etc/systemd/system/mavlink-router.service`
+
+[Unit]
+Description=MAVLink Router
+Wants=zerotier-one.service
+After=network-online.target zerotier-one.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/mavlink-routerd -e {groundstation}:14550
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
+
+start service 
+`sudo systemctl start mavlink-router.service`
+
+see errors
+`sudo journalctl -u mavlink-router.service`
+
+enable
+`sudo systemctl enable mavlink-router.service`
+
+check status
+`systemctl status mavlink-router.service`
