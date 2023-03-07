@@ -46,7 +46,7 @@ change config like this:
    `MavlinkDialect=common`
 
 `[UartEndpoint serial0]`
-   `Device=/dev/serial0`
+   `Device=/dev/ttyAMA0`
    `Baud=38400`
 
 `[UdpEndpoint local]`
