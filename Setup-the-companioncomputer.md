@@ -44,7 +44,8 @@ then go to `interface options`, select I6 `Serial Port`
 ### Disable Bluetoothdevice that is using UART
 * check for it with `ls /dev/ttyAMA0`
 * then edit the config.txt file `sudo nano /boot/config.txt`
-* add the following line after `[all]`: `dtoverlay=disable-bt`
+* add the following line after `[all]`:
+`dtoverlay=pi3-miniuart-bt` and `enable_uart=1`
 * reboot `sudo reboot`
 
 ### Check for the connection with the Flightcontroller
