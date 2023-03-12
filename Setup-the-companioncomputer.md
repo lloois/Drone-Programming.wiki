@@ -1,8 +1,8 @@
 Here I want to describe the installation of APSync in the Raspberry Pi Zero 2 and the setup in order to start Programming
 
-### Setup the Raspberry Pi with Rpanion
-An easy way ist to install the OS and Rpanion ist to flash an image on the Raspberry. An complete image for the SD Card is [here](https://www.docs.rpanion.com/software/rpanion-server). Follow the instructions and flash it with the Software [baleneEtcher](https://www.balena.io/etcher#download-etcher). 
-Next add a file named `wpa_supplicant.conf` to the boot folder on the SD card to get into whe WiFi. 
+### Set up the Raspberry Pi with Rpanion
+A easy way is to install the OS and Rpanion is to flash an image on the Raspberry. An complete image for the SD Card is [here](https://www.docs.rpanion.com/software/rpanion-server). Follow the instructions and flash it with the Software [baleneEtcher](https://www.balena.io/etcher#download-etcher). 
+Next add a file named `wpa_supplicant.conf` to the boot folder on the SD card to get into the WiFi. 
 Then add the following lines of code into the File:
 
         `country=DE (add your Countrycode here)`
@@ -15,9 +15,9 @@ Then add the following lines of code into the File:
             `psk="my_wifi_password_here"`
         `}`
 
-Of curse the country code, ssid and psk has to be modified.
+Of curse, the country code, ssid and psk has to be modified.
 
-Then we can insert the sd card in the Raspberry Py and can set up an SSH connection to our raspberry. 
+Then we can insert the SD card in the Raspberry Pi and can set up an SSH connection to our raspberry. 
 The username will be `pi` and the password will be `raspberry`
 
 ### Installations on the Raspberry Pi
@@ -51,6 +51,6 @@ then go to `interface options`, select I6 `Serial Port`
 ### Check for the connection with the Flightcontroller
 `mavproxy.py --master=/dev/ttyAMA0`
 
-If it fails, check for the Baudrate. 57600 is a typical value, which can be changed in Missionplaner.
+If it fails, check for the baudrate. 57600 is a typical value, which can be changed in Missionplaner.
 
-from here on, you can continue giving comands by [MAVProxy](https://ardupilot.org/mavproxy/)
+From here on, you can continue giving commands by [MAVProxy](https://ardupilot.org/mavproxy/)
