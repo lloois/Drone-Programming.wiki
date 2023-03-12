@@ -1,10 +1,10 @@
 # Installation
-The installation instruction is mostly simular to this guide form [RC Bellergy](https://bellergy.com/6-install-and-setup-mavlink-router/)
-Some minor fixes and adjustmends had to be done so it is needed to follow this guide to make it working.
+The installation instruction is mostly similar to this guide from [RC Bellergy](https://bellergy.com/6-install-and-setup-mavlink-router/)
+Some minor fixes and adjustments had to be done, so it is needed to follow this guide to make it working.
 
 ### Change swap sice
-To install mavlink, there is usualy a need to incease the swapsice of the raspberry pi.
-To increase the swapsice on the sd card, follow this steps:
+To install mavlink, there is usually a need to increase the swapsice of the Raspberry Pi.
+To increase the swapsice on the SD card, follow these steps:
 
 * `sudo dphys-swapfile swapoff`
 
@@ -12,16 +12,16 @@ open the swapfile:
 
 * `sudo nano /etc/dphys-swapfile`
 
-increase the sice, 1024 should be enough. Change the value `CONF_SWAPSIZE=1024`
+Increase the size, 1024 should be enough. Change the value `CONF_SWAPSIZE=1024`
 
-inicialise the swapfile
+Initialize the swapfile
 * `sudo dphys-swapfile setup`
 
 activate swap again:
 * `sudo dphys-swapfile swapon`
 
 ### install mavlink
-type the  following comands:
+type the  following commands:
 
 * `sudo apt update`
 * `sudo apt install git`
@@ -56,11 +56,11 @@ change config like this:
 *    Address=127.0.0.1
 *    Port=14550
 
-### Start mavlink router
+### Start mavlink-router
 
 `mavlink-routerd -e 192.168.178.35` (change the ip adress to your groundstation)
 
-### Connect QGroundcontroll to mavlink-router
+### Connect QGroundcontrol to mavlink-router
 
 ![image](https://user-images.githubusercontent.com/74785007/223428624-7e437010-10c2-407a-8ac5-b20687fa90c8.png)
 
